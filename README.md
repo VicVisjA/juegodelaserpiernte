@@ -35,3 +35,7 @@ No installation or dependencies required.
 ---
 
 This project showcases practical front-end fundamentals, interactive canvas development, input handling strategies, and browser-based real-time logic implementation.
+
+https://github.com/user-attachments/assets/b27c4f94-524d-42c1-97ac-ab7e4c79039d
+
+
